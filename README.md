@@ -1,16 +1,23 @@
-## Hi there 👋
+**👋 Hello!**
 
-<!--
-**denishartl/denishartl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am Denis, a passionate tinkerer and blogger from Germany.
 
-Here are some ideas to get you started:
+📚 My personal blog: <https://denishartl.com>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔭 Working at [@Stackmeisterei](https://github.com/Stackmeisterei) as a Cloud Solution Engineer
+
+- Microsoft Azure
+- GitHub Actions, Azure DevOps
+- Bicep, Terraform, YAML
+- ARM Templates
+
+🧐 Learning and playing around with:
+
+- AI
+- Azure/Cloud/DevOps
+- Home Automation (Homeassistant)
+
+📫 How to reach me:
+
+- LinkedIn: <https://www.linkedin.com/in/denis-hartl-45a331226/>
+- E-Mail: <hello@denishartl.com>
